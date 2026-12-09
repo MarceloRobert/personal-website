@@ -1,18 +1,20 @@
 import "./portfolio.css";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/locales";
-import { GlassContainer } from "@/components/GlassContainer";
-import { LinkWithIcon } from "@/components/LinkWithIcon";
-import { SocialLinksPill } from "@/components/SocialLinksPill";
 import Image from "next/image";
 import { ICONS } from "@/constants/icons";
-import { LanguageSelector } from "@/components/LanguageSelector";
-import { ThemeToggle } from "@/components/ThemeToggle";
-import { BackgroundGrid } from "@/components/BackgroundGrid";
-import { StateDebug } from "@/components/StateDebug";
-import { PageControls } from "@/components/SettingsControl";
-import { GridProvider } from "@/components/GridContext";
-import { GridToggle } from "@/components/GridToggle";
+import {
+  BackgroundGrid,
+  GlassContainer,
+  GridProvider,
+  GridToggle,
+  LanguageSelector,
+  LinkWithIcon,
+  PageControls,
+  SocialLinksPill,
+  StateDebug,
+  ThemeToggle,
+} from "@/components";
 
 // the css is specific to this page, so we can make a specific css file for it.
 // It could be imported as a module (as in portfolio.module.css), which helps with scoping,
