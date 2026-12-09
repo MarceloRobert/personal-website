@@ -65,7 +65,10 @@ export default async function Portfolio({ locale }: { locale: Locale }) {
         <section id="experience">
           <h2 className="portfolioHeading">{t("experienceTitle")}</h2>
           <article>
-            <h3 className="portfolioSubheading">{t("kernelciTitle")}</h3>
+            <h3 className="portfolioExperienceTitle">{t("kernelciTitle")}</h3>
+            <h4 className="portfolioExperienceSubtitle">
+              {t("kernelciSubtitle")}
+            </h4>
             <div className="portfolioParagraph">
               <Image
                 className="bg-white rounded-2xl mx-auto my-4 p-4 w-62.5"
@@ -131,7 +134,7 @@ export default async function Portfolio({ locale }: { locale: Locale }) {
         <section id="projects">
           <h2 className="portfolioHeading">{t("projectsTitle")}</h2>
           <article>
-            <h3 className="portfolioSubheading">{t("websiteTitle")}</h3>
+            <h3 className="portfolioProjectTitle">{t("websiteTitle")}</h3>
             <div className="portfolioParagraph">
               <p>{t("websiteDescription")}</p>
               <p>{t("websiteFeaturesIntro")}</p>
@@ -150,7 +153,7 @@ export default async function Portfolio({ locale }: { locale: Locale }) {
           </article>
           <hr className="w-1/2 mx-auto my-8" />
           <article>
-            <h3 className="portfolioSubheading">{t("hydroponicTitle")}</h3>
+            <h3 className="portfolioProjectTitle">{t("hydroponicTitle")}</h3>
             <div className="portfolioParagraph">
               <p>{t("hydroponicDescription")}</p>
               <p>{t("hydroponicDetails")}</p>
@@ -163,7 +166,7 @@ export default async function Portfolio({ locale }: { locale: Locale }) {
           </article>
           <hr className="w-1/2 mx-auto my-8" />
           <article>
-            <h3 className="portfolioSubheading">
+            <h3 className="portfolioProjectTitle">
               {t("portfolioPlatformTitle")}
             </h3>
             <div className="portfolioParagraph">
@@ -181,7 +184,7 @@ export default async function Portfolio({ locale }: { locale: Locale }) {
         </section>
         <section id="education">
           <h2 className="portfolioHeading">{t("educationTitle")}</h2>
-          <h3 className="portfolioSubheading">{t("educationDegree")}</h3>
+          <h3 className="portfolioProjectTitle">{t("educationDegree")}</h3>
           <p>{t("educationInstitution")}</p>
           <p>{t("educationPeriod")}</p>
           <p className="mt-4">{t("educationSubjects")}</p>

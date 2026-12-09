@@ -30,7 +30,7 @@ When adding new internationalization messages, write all message keys without ne
 
 ```json
 {
-  "portfolioExperienceTitle": "Experience"
+  "experienceTitle": "Experience"
 }
 ```
 
