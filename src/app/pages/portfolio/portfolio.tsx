@@ -14,6 +14,8 @@ import {
   SocialLinksPill,
   StateDebug,
   ThemeToggle,
+  ExtLink,
+  OtherProjectItem,
 } from "@/components";
 
 // the css is specific to this page, so we can make a specific css file for it.
@@ -183,6 +185,40 @@ export default async function Portfolio({ locale }: { locale: Locale }) {
               />
             </div>
           </article>
+          <section id="otherProjects">
+            <h2 className="portfolioSubheading">{t("otherProjects")}</h2>
+            <div>
+              <OtherProjectItem
+                locale={locale}
+                titleKey="otherProjectsAddonTitle"
+                descriptionKey="otherProjectsAddonDescription"
+                links={[
+                  {
+                    titleKey: "otherProjectsAddonRepositoryTitle",
+                    href: "https://github.com/MarceloRobert/linkedin-job-desc-expander",
+                    urlTextKey: "otherProjectsAddonRepositoryLinkText",
+                  },
+                  {
+                    titleKey: "otherProjectsAddonPageTitle",
+                    href: "https://addons.mozilla.org/en-US/firefox/addon/linkedin-job-desc-expander/",
+                    urlTextKey: "otherProjectsAddonPageLinkText",
+                  },
+                ]}
+              />
+              <OtherProjectItem
+                locale={locale}
+                titleKey="otherProjectsDriveonTitle"
+                descriptionKey="otherProjectsDriveonDescription"
+                links={[
+                  {
+                    titleKey: "otherProjectsDriveonRepositoryTitle",
+                    href: "https://github.com/MarceloRobert/driveon-open-react-template",
+                    urlTextKey: "otherProjectsDriveonRepositoryLinkText",
+                  },
+                ]}
+              />
+            </div>
+          </section>
         </section>
         <section id="education">
           <h2 className="portfolioHeading">{t("educationTitle")}</h2>
@@ -195,18 +231,6 @@ export default async function Portfolio({ locale }: { locale: Locale }) {
     </GridProvider>
   );
 }
-
-const ExtLink = ({
-  href,
-  children,
-}: {
-  href: string;
-  children: React.ReactNode;
-}) => (
-  <a href={href} target="_blank" rel="noopener noreferrer">
-    {children}
-  </a>
-);
 
 const ProjectLink = ({ text, href }: { text: string; href: string }) => {
   return (

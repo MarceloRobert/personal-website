@@ -1,5 +1,16 @@
 {
   "portfolio": {
+    "otherProjects": "Additional works",
+    "otherProjectsAddonTitle": "Open source Firefox add-on for LinkedIn",
+    "otherProjectsAddonDescription": "An add-on to re-expand job descriptions on LinkedIn, improving user experience. Made with javascript, aided by GPT-6 Luna.",
+    "otherProjectsAddonRepositoryTitle": "Open source code",
+    "otherProjectsAddonRepositoryLinkText": "GitHub Repository",
+    "otherProjectsAddonPageTitle": "Extension page",
+    "otherProjectsAddonPageLinkText": "Firefox Extensions",
+    "otherProjectsDriveonTitle": "Ride sharing startup page",
+    "otherProjectsDriveonDescription": "A landing page finishing a startup concept project. Made with Next.js, TailwindCSS, with integration to Google Maps API.",
+    "otherProjectsDriveonRepositoryTitle": "Repository",
+    "otherProjectsDriveonRepositoryLinkText": "GitHub",
     "gridHide": "Hide grid",
     "gridShow": "Show grid",
     "controlMenuOpen": "Show display controls",

@@ -11,3 +11,5 @@ export * from "./SettingsControl";
 export * from "./SocialLinksPill";
 export * from "./StateDebug";
 export * from "./ThemeToggle";
+export * from "./ExtLink";
+export * from "./OtherProjectItem";
